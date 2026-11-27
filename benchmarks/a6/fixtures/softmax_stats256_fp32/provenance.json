@@ -1,0 +1,22 @@
+{
+  "source": "/mnt/e/vfsimulator/.worktrees/MultiSoC-membar-refactor/VFtest/cce/softmax_stats256/softmax_fp32_stats256_a6.cce",
+  "source_sha256": "5aa06e8e0b5bb5e12c713d0d62dd25b8746dd5db9c7dd388ebc694f996f7e99b",
+  "snapshot_commit": "88dc7d7d1d048adeb3b20b28f0159c7450ec199e",
+  "files": [
+    {
+      "file": "comparison.json",
+      "sha256": "023f8aace0f3191b63ee8d23ba49e03f49a3ca553fb7799f8727a247a881a48f",
+      "source": "/mnt/e/vfsimulator/results/softmax_stats256_20261127/vfsim/a6_fp32/stats256/comparison.json"
+    },
+    {
+      "file": "global/done_by_cycle.json",
+      "sha256": "e56a2d9a36c7f3876ec8a6d37a464e20c439f15fe2b71941de491e51a6a7026b",
+      "source": "/mnt/e/vfsimulator/results/softmax_stats256_20261127/vfsim/a6_fp32/stats256/global/done_by_cycle.json"
+    },
+    {
+      "file": "local/done_by_cycle.json",
+      "sha256": "e168b53fcbc0ed3696208c7e5af9632660636f4d600bb0fd4524d15ec0941788",
+      "source": "/mnt/e/vfsimulator/results/softmax_stats256_20261127/vfsim/a6_fp32/stats256/local/done_by_cycle.json"
+    }
+  ]
+}

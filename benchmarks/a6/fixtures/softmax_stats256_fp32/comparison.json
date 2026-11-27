@@ -1,0 +1,60 @@
+{
+  "source": "/mnt/e/vfsimulator/.worktrees/MultiSoC-membar-refactor/VFtest/cce/softmax_stats256/softmax_fp32_stats256_a6.cce",
+  "source_sha256": "5aa06e8e0b5bb5e12c713d0d62dd25b8746dd5db9c7dd388ebc694f996f7e99b",
+  "global_cycles": 678,
+  "local_cycles": 574,
+  "comparison": {
+    "removed_membars": 2,
+    "baseline": {
+      "cycles_executed": 675,
+      "vf_end_cycle": 678,
+      "results_dir": "/mnt/e/vfsimulator/results/softmax_stats256_20261127/vfsim/a6_fp32/stats256/global",
+      "trace_path": "/mnt/e/vfsimulator/results/softmax_stats256_20261127/vfsim/a6_fp32/stats256/global/trace.json",
+      "linear_inst_count": 61,
+      "soc": "DV121",
+      "soc_selector": "a6",
+      "soc_expansion_stats": {
+        "expanded_instruction_count": 2,
+        "generated_instruction_count": 4
+      },
+      "compiler_optimization_stats": {
+        "enabled": true,
+        "hoisted_instruction_count": 0,
+        "moves": []
+      }
+    },
+    "local": {
+      "cycles_executed": 571,
+      "vf_end_cycle": 574,
+      "results_dir": "/mnt/e/vfsimulator/results/softmax_stats256_20261127/vfsim/a6_fp32/stats256/local",
+      "trace_path": "/mnt/e/vfsimulator/results/softmax_stats256_20261127/vfsim/a6_fp32/stats256/local/trace.json",
+      "linear_inst_count": 59,
+      "soc": "DV121",
+      "soc_selector": "a6",
+      "soc_expansion_stats": {
+        "expanded_instruction_count": 2,
+        "generated_instruction_count": 4
+      },
+      "compiler_optimization_stats": {
+        "enabled": true,
+        "hoisted_instruction_count": 0,
+        "moves": []
+      },
+      "ub_dependency_mode": "range_overlap",
+      "memory_ordering_stats": {
+        "precise_access_count": 672,
+        "total_access_count": 672,
+        "precise_access_ratio": 1.0,
+        "local_dependency_edges": 0,
+        "precise_dependency_edges": 0,
+        "fallback_dependency_edges": 0,
+        "fallback_warning_count": 0,
+        "ub_dependency_blocked_cycles": 0
+      }
+    },
+    "cycle_delta": 104,
+    "dynamic_instruction_count": 1227,
+    "op_form_distribution_match": true,
+    "dynamic_instruction_order_match": true
+  }
+}
