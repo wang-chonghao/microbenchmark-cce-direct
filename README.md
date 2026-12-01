@@ -4,6 +4,15 @@ This repository compiles one CCE kernel and runs it directly through the CANN ca
 
 The default kernel is `op_kernel/kernel.cce`, a SIMD VF `A = B + C` fp32 example with GM -> UB -> vector compute -> GM.
 
+## DV121 Logit Grad Unroll Sweep
+
+Run the standalone report's original Logit Grad u1/u3/u4/u5/u6/u8 variants with
+`python run_a6_logit_grad.py --output results/a6_logit_grad_run1`.
+The script reuses the bundled CCE/input files, checks numerical outputs and GM
+guards, and writes `logit_grad_summary.csv` / `.json` with per-variant VF cycles.
+See [`docs/A6_LOGIT_GRAD.md`](docs/A6_LOGIT_GRAD.md) for compiler/debug-simulator
+setup, source paths, timing definitions and compile-only/reanalysis commands.
+
 ## A6 Instruction Benchmarks
 
 Batch execution defaults to common operations and EXU2 candidates first, with
